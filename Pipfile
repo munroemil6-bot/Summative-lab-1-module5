@@ -5,6 +5,10 @@ name = "pypi"
 
 [packages]
 flask = "*"
+requests = "*"
+pytest = "*"
+pytest-mock = "*"
+gunicorn = "*"
 
 [dev-packages]
 

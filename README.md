@@ -46,9 +46,3 @@ pipenv run pytest -q
 - `DELETE /inventory/<id>` – Delete item
 - `GET /inventory/find?barcode=XXX` – Find from OpenFoodFacts and add
 
-## Deploy to Render
-
-1. Create a new Web Service on Render, connect this GitHub repo
-2. Build command: `pip install -r requirements.txt` (or Render uses Pipfile automatically)
-3. Start command: `gunicorn app:app --bind 0.0.0.0:$PORT`
-4. Deploy and test at your Render URL
