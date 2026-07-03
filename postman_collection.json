@@ -1,0 +1,12 @@
+{
+  "info": {"name": "Inventory API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name":"Get all","request":{"method":"GET","url":{"raw":"{{base}}/inventory","host":["{{base}}"],"path":["inventory"]}}},
+    {"name":"Get one","request":{"method":"GET","url":{"raw":"{{base}}/inventory/1","host":["{{base}}"],"path":["inventory","1"]}}},
+    {"name":"Create","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"product_name\": \"Sample\",\n  \"brands\": \"Brand\",\n  \"price\": 1.99,\n  \"stock\": 5\n}"},"url":{"raw":"{{base}}/inventory","host":["{{base}}"],"path":["inventory"]}}},
+    {"name":"Update","request":{"method":"PATCH","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"price\": 2.49\n}"},"url":{"raw":"{{base}}/inventory/1","host":["{{base}}"],"path":["inventory","1"]}}},
+    {"name":"Delete","request":{"method":"DELETE","url":{"raw":"{{base}}/inventory/1","host":["{{base}}"],"path":["inventory","1"]}}},
+    {"name":"Find by barcode","request":{"method":"GET","url":{"raw":"{{base}}/inventory/find?barcode=045000000000","host":["{{base}}"],"path":["inventory","find"],"query":[{"key":"barcode","value":"045000000000"}]}}}
+  ],
+  "variable": [{"key":"base","value":"http://127.0.0.1:5000"}]
+}
